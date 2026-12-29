@@ -1,0 +1,28 @@
+{
+  "name": "mh185/multichain-memo-address-validator",
+  "description": "Deterministic pre-flight address format and mandatory destination tag/memo validator across 46 blockchains for PHP 8+ and AI agent pipelines.",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://allswap.io/tools/address-validator",
+  "keywords": [
+    "blockchain",
+    "web3",
+    "crypto",
+    "address-validator",
+    "memo",
+    "mcp",
+    "multichain"
+  ],
+  "support": {
+    "docs": "https://allswap.io/docs/mcp",
+    "source": "https://github.com/mh185/multichain-memo-address-validator-php"
+  },
+  "require": {
+    "php": ">=8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "AllSwap\\Validator\\": "src/"
+    }
+  }
+}
